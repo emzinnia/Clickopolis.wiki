@@ -5,8 +5,9 @@ Buildings are a vital part of empire growth in Clickopolis. They add countless e
 After each subsequent purchase, the cost of the building increases as follows.
 
 Table of Contents
-* [Hut](#Hut)
-* [Granary](#Granary)
+* Ancient Era
+  * [Hut](#Hut)
+  * [Granary](#Granary)
 
 New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 
