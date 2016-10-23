@@ -13,6 +13,10 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 
 ### Hut
 
++------|---------------+
+| a      |           +
+| fa       | dfas     +
+
 **Cost**: 15 ![prod][prod]
 
 **Starting Era**: Ancient
