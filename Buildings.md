@@ -6,32 +6,15 @@ After each subsequent purchase, the cost of the building increases as follows.
 
 New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 
+## Ancient Era
 
-<table>
- <thead>
-   <tr>
-     <td>Name</td>
-     <td>Start Era</td>
-     <td>End Era</td>
-     <td>Cost <img src="https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/prod.png" /></td>
-     <td>Description</td>
-     <td>Effect</td>
-     <td>Cult?</td>
-   </tr>
- </thead>
- <tbody>
-   <tr>
-     <td>Hut</td>
-     <td>Ancient</td>
-     <td>Medieval</td>
-     <td>15</td>
-     <td>Air conditiong would be nice though.</td>
-     <td>+1 <img src="https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/happy.png" /></td>
-     <td>&mdash;</td>
-   </tr>
-  </tbody>
-</table>
-
+### Hut
+*Cost*: 15 ![prod][prod]
+*Starting Era*: Ancient
+*Ending Era*: Medieval
+*Description*: Air conditioning would be nice though.
+*Effect*: +1 ![happy][happy]
+*Cult*: &mdash;
 
 
 [happy]: https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/happy.png
