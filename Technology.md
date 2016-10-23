@@ -18,7 +18,7 @@ Research Cost = Floor of (Population * 3) + (Research Cost * .8)
 | ------------- | ------------- |
 | Description | The one that never gets obsolete. |
 | Starting Era  | Ancient |
-| Effect | +.2 ![food][food] PS per Farmer |
+| Effect | +.2 https://github.com/EmmaRamirez/Clickopolis/blob/master/src/img/food.png?raw=true PS per Farmer |
 | Leads To | Animal Husbandry, Archery, Fishing, Mining, Mysticism, The Wheel |
 
 ### Animal Husbandry
