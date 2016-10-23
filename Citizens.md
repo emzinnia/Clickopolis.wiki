@@ -14,7 +14,7 @@ Whenever your population grows by one, you gain a new citizen. Each citizen cont
 | Effect | +.2 ![food][food] PC |
 | Effect | +1.2 ![food][food] PS |
 
-# Miner
+## Miner
 | Metric | Info |
 | ------------- | ------------- |
 | Unlocked By | Mining |
