@@ -13,6 +13,7 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 
 ### Hut
 
+| First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
