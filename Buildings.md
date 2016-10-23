@@ -11,7 +11,9 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 |---------|:---------:|:--------:|-------------------:|----------------------------------------|------------------------|------|
 | Hut     |  Ancient  | Medieval |                 15 | Air conditioning would be nice though. | +1 ![happy][happy]     | X    |
 | Granary |  Ancient  |  &mdash; |                 25 | Feeds all your cute animals.           | +200 ![food][food] max | X    |
-|         |           |          |                    |                                        |                        | X    |
+|  Quarry       |    Ancient       |    &mdash;      |       30             |                                        |                        | X    |
+
+
 
 
 [happy]: https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/happy.png
