@@ -3,8 +3,8 @@
 Technology, or Tech, enables you to advance your empire in an endless number of way, including bringing you into new eras.
 
 * Ancient Era
-  * [Agriculture](#Agriculture)
-  * [Animal Husbandry](#Animal Husbandry)
+  * [Agriculture](#agriculture)
+  * [Animal Husbandry](#animal-husbandry)
 
 ## Ancient Era
 
