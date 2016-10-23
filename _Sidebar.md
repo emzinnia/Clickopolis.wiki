@@ -1,8 +1,8 @@
-**[[Home]]**
+* **[[Home]]**
 
-  **[[Running Clickopolis]]**
+*   **[[Running Clickopolis]]**
 
-  **[[Contributing to Clickopolis]]**
+*   **[[Contributing to Clickopolis]]**
 
 **[[Buildings]]**
 
