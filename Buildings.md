@@ -4,7 +4,7 @@ Buildings are a vital part of empire growth in Clickopolis. They add countless e
 
 After each subsequent purchase, the cost of the building increases as follows.
 
-New ![prod][prod] Cost = ![prodcosteq][prodCostEq]
+New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 
 
 | Name    | Start Era |  End Era | ![prod][prod] Cost | Description                            | Effect                 | Cult |
