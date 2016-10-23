@@ -10,13 +10,20 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 <table>
  <thead>
    <tr>
-     <td>Item</td>
+     <td>Name</td>
+     <td>Description<td>
+     <td>Effect</td>
+     <td>Cult?</td>
    </tr>
  </thead>
  <tbody>
    <tr>
      <td>Item x</td>
+     <td></td>
+     <td></td>
+     <td></td>
    </tr>
+  </tbody>
 </table>
 
 
