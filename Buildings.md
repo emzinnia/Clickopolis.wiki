@@ -1,6 +1,6 @@
 # Buildings
 
-Buildings are a vital part of empire growth in Clickopolis. They add countless effects and flexibility into your game plan. Though most buildings are unlocked through technologies, some are accessed in different ways. Each building costs ![prod][prod], but they can also be purchased using Money.
+Buildings are a vital part of empire growth in Clickopolis. They add countless effects and flexibility into your game plan. Though most buildings are unlocked through technologies, some are accessed in different ways. Each building costs <img src="https://github.com/EmmaRamirez/Clickopolis/blob/master/src/img/prod.png?raw=true" height="16" />, but they can also be purchased using Money.
 
 After each subsequent purchase, the cost of the building increases as follows.
 
@@ -27,7 +27,7 @@ Table of Contents
   * [Plantation](#plantation)
   * [Walls](#walls)
 
-New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
+New <img src="https://github.com/EmmaRamirez/Clickopolis/blob/master/src/img/prod.png?raw=true" height="16" /> Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 
 ## Ancient Era
 
@@ -35,7 +35,7 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 
 | Metric | Info |
 | ------------- | ------------- |
-| Cost ![prod][prod] | 15  |
+| Cost <img src="https://github.com/EmmaRamirez/Clickopolis/blob/master/src/img/prod.png?raw=true" height="16" /> | 15  |
 | Description | Air conditioning would be nice though. |
 | Starting Era  | Ancient |
 | Ending Era | Medieval |
@@ -45,7 +45,7 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 ### Granary
 | Metric | Info |
 | ------------- | ------------- |
-| Cost ![prod][prod] | 25  |
+| Cost <img src="https://github.com/EmmaRamirez/Clickopolis/blob/master/src/img/prod.png?raw=true" height="16" /> | 25  |
 | Description | Feeds all your cute animals. |
 | Starting Era  | Ancient |
 | Ending Era | &mdash; |
