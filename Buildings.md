@@ -49,7 +49,7 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 | Description | Feeds all your cute animals. |
 | Starting Era  | Ancient |
 | Ending Era | &mdash; |
-| Effect | +200 <img src="https://github.com/EmmaRamirez/Clickopolis/blob/master/src/img/food.png?raw=true" /> |
+| Effect | +200 <img src="https://github.com/EmmaRamirez/Clickopolis/blob/master/src/img/food.png?raw=true" height="16" /> |
 | Cult Bonus | &mdash; |
 
 
