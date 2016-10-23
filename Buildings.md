@@ -16,21 +16,21 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 | Metric | Info |
 | ------------- | ------------- |
 | Cost ![prod][prod] | 15  |
+| Description | Air conditioning would be nice though. |
 | Starting Era  | Ancient |
 | Ending Era | Medieval |
-| Description | Air conditioning would be nice though. |
 | Effect | +1 ![happy][happy] |
-| Cult | &mdash; |
+| Cult Bonus | &mdash; |
 
 ### Granary
 | Metric | Info |
 | ------------- | ------------- |
 | Cost ![prod][prod] | 25  |
+| Description | Feeds all your cute animals. |
 | Starting Era  | Ancient |
 | Ending Era | &mdash; |
-| Description | Feeds all your cute animals. |
 | Effect | +200 ![food][food] |
-| Cult | &mdash; |
+| Cult Bonus | &mdash; |
 
 
 
