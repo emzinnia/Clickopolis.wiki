@@ -10,10 +10,28 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 
 ### Hut
 *Cost*: 15 ![prod][prod]
+
 *Starting Era*: Ancient
+
 *Ending Era*: Medieval
+
 *Description*: Air conditioning would be nice though.
+
 *Effect*: +1 ![happy][happy]
+
+*Cult*: &mdash;
+
+### Granary
+*Cost*: 25 ![prod][prod]
+
+*Starting Era*: Ancient
+
+*Ending Era*: &mdash;
+
+*Description*: Feeds all your cute animals.
+
+*Effect*: +200 ![food][food] max
+
 *Cult*: &mdash;
 
 
