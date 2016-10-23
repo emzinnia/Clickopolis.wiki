@@ -8,6 +8,24 @@ Table of Contents
 * Ancient Era
   * [Hut](#Hut)
   * [Granary](#Granary)
+  * [Quarry](#Quarry)
+  * [Barracks](#Barracks)
+  * [Temple](#Temple)
+  * [Asclepeia](#Asclepeia)
+  * [Graveyard](#Graveyard)
+  * [Fort](#Fort)
+  * [Ziggurat](#Ziggurat)
+* Classical Era
+  * [Ampitheatre](#Ampitheatre)
+  * [Colloseum](#Colloseum)
+  * [Courthouse](#Courthouse)
+  * [Forum](#Forum)
+  * [Harbor](#Harbor)
+  * [Lighthouse](#Lighthouse)
+  * [Market](#Market)
+  * [Mint](#Mint)
+  * [Plantation](#Plantation)
+  * [Walls](#Walls)
 
 New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 
