@@ -13,7 +13,7 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 
 ### Hut
 
-|  |  |
+| Metric | Info |
 | ------------- | ------------- |
 | Cost ![prod][prod] | 15  |
 | Starting Era  | Ancient |
@@ -22,30 +22,16 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 | Effect | +1 ![happy][happy] |
 | Cult | &mdash; |
 
-**Cost**: 15 ![prod][prod]
-
-**Starting Era**: Ancient
-
-**Ending Era**: Medieval
-
-**Description**: Air conditioning would be nice though.
-
-**Effect**: +1 ![happy][happy]
-
-**Cult**: &mdash;
-
 ### Granary
-**Cost**: 25 ![prod][prod]
+| Metric | Info |
+| ------------- | ------------- |
+| Cost ![prod][prod] | 25  |
+| Starting Era  | Ancient |
+| Ending Era | &mdash; |
+| Description | Feeds all your cute animals. |
+| Effect | +200 ![food][food] |
+| Cult | &mdash; |
 
-**Starting Era**: Ancient
-
-**Ending Era**: &mdash;
-
-**Description**: Feeds all your cute animals.
-
-**Effect**: +200 ![food][food] max
-
-**Cult**: &mdash;
 
 
 ***
