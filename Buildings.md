@@ -9,6 +9,7 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 ## Ancient Era
 
 ### Hut
+
 **Cost**: 15 ![prod][prod]
 
 **Starting Era**: Ancient
@@ -33,6 +34,11 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 **Effect**: +200 ![food][food] max
 
 **Cult**: &mdash;
+
+
+***
+
+## Classical Era
 
 
 [happy]: https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/happy.png
