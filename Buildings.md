@@ -14,7 +14,7 @@ New ![prod][prod] Cost = ![prodcosteq][prodCostEq]
 |         |           |          |                    |                                        |                        | X    |
 
 
-[happy]: img/happy.png
-[food]: img/food.png
-[prod]: img/prod.png
-[prodCostEq]: img/prodcost-eq.png
+[happy]: https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/happy.png
+[food]: https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/food.png
+[prod]: https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/prod.png
+[prodCostEq]: https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/prodcost-eq.png
