@@ -4,8 +4,8 @@
 
 *   **[[Contributing to Clickopolis]]**
 
-**[[Buildings]]**
+* **[[Buildings]]**
 
-**[[Citizens]]**
+* **[[Citizens]]**
 
-**[[Technology]]**
+* **[[Technology]]**
