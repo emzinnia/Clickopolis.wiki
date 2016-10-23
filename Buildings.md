@@ -11,6 +11,9 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
  <thead>
    <tr>
      <td>Name</td>
+     <td>Start Era</td>
+     <td>End Era</td>
+     <td>Cost</td>
      <td>Description<td>
      <td>Effect</td>
      <td>Cult?</td>
@@ -18,10 +21,12 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
  </thead>
  <tbody>
    <tr>
-     <td>Item x</td>
-     <td></td>
-     <td></td>
-     <td></td>
+     <td>Hut</td>
+     <td>Ancient</td>
+     <td>Medieval</td>
+     <td>Air conditiong would be nice though.</td>
+     <td>+1 ![happy][happy]</td>
+     <td>&mdash;</td>
    </tr>
   </tbody>
 </table>
