@@ -14,7 +14,7 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
      <td>Start Era</td>
      <td>End Era</td>
      <td>Cost <img src="https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/prod.png" /></td>
-     <td>Description<td>
+     <td>Description</td>
      <td>Effect</td>
      <td>Cult?</td>
    </tr>
