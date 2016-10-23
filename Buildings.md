@@ -1,11 +1,12 @@
-<style>
-strong { background: #eee; }
-</style>
 # Buildings
 
 Buildings are a vital part of empire growth in Clickopolis. They add countless effects and flexibility into your game plan. Though most buildings are unlocked through technologies, some are accessed in different ways. Each building costs ![prod][prod], but they can also be purchased using Money.
 
 After each subsequent purchase, the cost of the building increases as follows.
+
+Table of Contents
+* [Hut](#Hut)
+* [Granary](#Granary)
 
 New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 
