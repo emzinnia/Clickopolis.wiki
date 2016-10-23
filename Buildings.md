@@ -13,7 +13,7 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
      <td>Name</td>
      <td>Start Era</td>
      <td>End Era</td>
-     <td>Cost</td>
+     <td>Cost <img src="https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/prod.png" /></td>
      <td>Description<td>
      <td>Effect</td>
      <td>Cult?</td>
@@ -24,6 +24,7 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
      <td>Hut</td>
      <td>Ancient</td>
      <td>Medieval</td>
+     <td>15</td>
      <td>Air conditiong would be nice though.</td>
      <td>+1 <img src="https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/happy.png" /></td>
      <td>&mdash;</td>
