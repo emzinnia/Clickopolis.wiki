@@ -13,9 +13,9 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 
 ### Hut
 
-+------|---------------+
-| a      |           +
-| fa       | dfas     +
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 **Cost**: 15 ![prod][prod]
 
