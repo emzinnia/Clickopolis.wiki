@@ -25,7 +25,7 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
      <td>Ancient</td>
      <td>Medieval</td>
      <td>Air conditiong would be nice though.</td>
-     <td>+1 ![happy][happy]</td>
+     <td>+1 <img src="https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/happy.png" /></td>
      <td>&mdash;</td>
    </tr>
   </tbody>
