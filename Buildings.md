@@ -7,12 +7,17 @@ After each subsequent purchase, the cost of the building increases as follows.
 New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 
 
-| Name    | Start Era |  End Era | ![prod][prod] Cost | Description                            | Effect                 | Cult |
-|---------|:---------:|:--------:|-------------------:|----------------------------------------|------------------------|------|
-| Hut     |  Ancient  | Medieval |                 15 | Air conditioning would be nice though. | +1 ![happy][happy]     | X    |
-| Granary |  Ancient  |  &mdash; |                 25 | Feeds all your cute animals.           | +200 ![food][food] max | X    |
-|  Quarry       |    Ancient       |    &mdash;      |       30             |          Your very own diamond in the rough.                              |           +200 ![prod][prod] max             | X    |
-
+<table>
+ <thead>
+   <tr>
+     <td>Item</td>
+   </tr>
+ </thead>
+ <tbody>
+   <tr>
+     <td>Item x</td>
+   </tr>
+</table>
 
 
 
