@@ -13,10 +13,14 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 
 ### Hut
 
-| First Header  | Second Header |
+|  |  |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Cost ![prod][prod] | 15  |
+| Starting Era  | Ancient |
+| Ending Era | Medieval |
+| Description | Air conditioning would be nice though. |
+| Effect | +1 ![happy][happy] |
+| Cult | &mdash; |
 
 **Cost**: 15 ![prod][prod]
 
