@@ -9,30 +9,30 @@ New ![prod][prod] Cost = Square Root of (ProdCost + (ProdCost * 1.25))
 ## Ancient Era
 
 ### Hut
-*Cost*: 15 ![prod][prod]
+**Cost**: 15 ![prod][prod]
 
-*Starting Era*: Ancient
+**Starting Era**: Ancient
 
-*Ending Era*: Medieval
+**Ending Era**: Medieval
 
-*Description*: Air conditioning would be nice though.
+**Description**: Air conditioning would be nice though.
 
-*Effect*: +1 ![happy][happy]
+**Effect**: +1 ![happy][happy]
 
-*Cult*: &mdash;
+**Cult**: &mdash;
 
 ### Granary
-*Cost*: 25 ![prod][prod]
+**Cost**: 25 ![prod][prod]
 
-*Starting Era*: Ancient
+**Starting Era**: Ancient
 
-*Ending Era*: &mdash;
+**Ending Era**: &mdash;
 
-*Description*: Feeds all your cute animals.
+**Description**: Feeds all your cute animals.
 
-*Effect*: +200 ![food][food] max
+**Effect**: +200 ![food][food] max
 
-*Cult*: &mdash;
+**Cult**: &mdash;
 
 
 [happy]: https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/happy.png
