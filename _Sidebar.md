@@ -4,6 +4,7 @@
 
      *   **[[Contributing to Clickopolis]]**
 
+     *   **[[Game Overview]]**
 * **[[Buildings]]**
 
 * **[[Citizens]]**
