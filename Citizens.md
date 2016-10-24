@@ -2,7 +2,7 @@
 
 Citizens are members of your population that can fulfill specific roles and give specific bonuses.
 
-Whenever your population grows by one, you gain a new citizen. Each citizen contributes a base 2 $, 2 Science, 1 Anger, and 1 Pollution. They also eat 1 Food.
+Whenever your population grows by one, you gain a new citizen. Each citizen contributes a base 2 ![coin](images/coin.png), 2 ![research](images/research.png), 1 ![anger](images/anger.png), and 1 ![pollution](images/pollution.png). They also eat 1 ![food](images/food.png).
 
 ## Farmer
 
