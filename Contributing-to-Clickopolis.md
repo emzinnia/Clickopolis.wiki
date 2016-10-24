@@ -10,6 +10,7 @@ Clickopolis uses [Typescript](http://typescriptlang.org), a typed super set of J
 
 The codebase itself...is a mess right now. Here's rundown of the structure
 
+```
 > dist
   > generated files (including bundle.js)
 > node_modules (not checked into VC)
@@ -26,6 +27,7 @@ The codebase itself...is a mess right now. Here's rundown of the structure
 > typings
 server.js
 webpack.config.js & other config files
+```
 
 The main issue is that index.ts is *really* much larger than it should be, and things should be modularized more. An ideal index file should be no longer than 200 lines, excluding import statements. Alongside that, naming of certain files would make more sense, like switching `biome.ts` to `interface.biome.ts`.
 
