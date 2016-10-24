@@ -43,6 +43,18 @@ I'd personally suggest using Atom or Sublime Text because they both support tsli
 
 Another thing that needs to be done is fixing the build process. For example, there's no real reason to generate independent css files by running the `stylus` command, it's really inefficient. Webpack should be used to control and automate all of these things.
 
+### Branching
+
+When you want to contribute, start by making a new branch. You should name your branch based off this scehem
+
+|------|--------|
+| `feature/**` | For additional features to the game |
+| `experiment/**` | For experimental stuff, like laser grid capabilities |
+| `refactor/**` | For code refactoring |
+| `tests/**` | For code tests |
+| `docs/**` | For documentation changes (most should happen in the wiki) |
+| `[your-name]/**` | For miscellaneous code you write |
+
 #### Testing
 
 Alongside that, we need more testing for the code. Cause we have, like none, at all.
