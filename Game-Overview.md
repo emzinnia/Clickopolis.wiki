@@ -6,7 +6,7 @@ Clickopolis is, to anyone's suspicion, and idle game with a lot of Civilization 
 
 Here a rundown of the core mechanics in the game.
 
-### [food] and [prod]
+### ![food] and ![prod]
 
 
 
