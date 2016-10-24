@@ -56,6 +56,10 @@ When you want to contribute, start by making a new branch. You should name your 
 | `docs/**` | For documentation changes (most should happen in the wiki) |
 | `[your-name]/**` | For miscellaneous code you write |
 
+### Commits & Pull Requests
+
+When you add a commit, my general advice is to either start with a verb or single word, ie `use logarithmic function for research growth` or `bugfix: game no longer crashes when you type in 'spooopy'`. Either is fine, just always ask yourself: will I know what x commit does if I read just the commit message a year from now? Pull Requests are pretty much the same in that regard. Usually, I'll take care of any PRs & merge-conflicts.
+
 #### Testing
 
 Alongside that, we need more testing for the code. Cause we have, like none, at all.
