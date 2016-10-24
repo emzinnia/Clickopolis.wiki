@@ -2,7 +2,7 @@
 
 Technology, or Tech, enables you to advance your empire in an endless number of way, including bringing you into new eras.
 
-Technology is purchased using ![research][blob/master/img/research.png], which grows by this equation:
+Technology is purchased using ![images/research.png], which grows by this equation:
 
 Research Cost = Floor of (Population * 3) + (Research Cost * .8)
 
