@@ -47,7 +47,8 @@ Another thing that needs to be done is fixing the build process. For example, th
 
 When you want to contribute, start by making a new branch. You should name your branch based off this scehem
 
-|-----+--------|
+| Branch Name | Purpose |
+|-------------|---------|
 | `feature/**` | For additional features to the game |
 | `experiment/**` | For experimental stuff, like laser grid capabilities |
 | `refactor/**` | For code refactoring |
