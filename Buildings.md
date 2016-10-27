@@ -60,4 +60,4 @@ Table of Contents
 ## Classical Era
 
 
-[happy]: happy.png
+[happy]: images/happy.png
