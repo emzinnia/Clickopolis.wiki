@@ -5,12 +5,13 @@
 | Leader  | Trait 1 | Trait 2 | Locked Trait | Unique Building |
 | ------------- | ------------- | ------| ----- | ---- |
 | Abraham Lincoln | Tactical | Charismatic | ??? | ??? |
-| Margart Thatcher | Fiscal | ??? | ??? | ??? |
-
+| Margaret Thatcher | Fiscal | Industrious | ??? | ??? |
+| Nelson Mandela | Peaceful | ??? | ??? | dsfa |
 
 ## Traits
 
 * `Tactical` 
+   * 
 * `Charismatic`
 * `Fiscal`
    * Buildings are 25% cheaper to purchase
