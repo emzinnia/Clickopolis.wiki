@@ -40,7 +40,7 @@ Table of Contents
 | Description | Air conditioning would be nice though. |
 | Starting Era  | Ancient |
 | Ending Era | Medieval |
-| Effect | +1 ![happy][happy] |
+| Effect | +1 ![happy][happy], +3 ![happy][happy] when you build 10 Huts |
 | Cult Bonus | &mdash; |
 
 ### Granary
@@ -60,7 +60,4 @@ Table of Contents
 ## Classical Era
 
 
-[happy]: https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/happy.png
-[food]: https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/food.png
-[prod]: https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/prod.png
-[prodCostEq]: https://github.com/EmmaRamirez/Clickopolis/raw/master/docs/img/prodcost-eq.png
+[happy]: happy.png
