@@ -2,15 +2,9 @@
 
 ## Leaders
 
-**Abraham Lincoln**
-
-Traits: Tactical, Charismatic
-Locked Trait: 
-
-
-**Margaret Thatcher**
-Traits: Fiscal, 
-Locked Trait:
+| Leader  | Trait 1 | Trait 2 | Locked Trait | Unique Building |
+| ------------- | ------------- |
+| Abraham Lincoln | Tactical | Charismatic | ??? | ??? |
 
 
 ## Traits
