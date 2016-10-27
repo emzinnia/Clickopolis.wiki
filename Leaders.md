@@ -3,7 +3,7 @@
 ## Leaders
 
 | Leader  | Trait 1 | Trait 2 | Locked Trait | Unique Building |
-| ------------- | ------------- |
+| ------------- | ------------- | ------| ----- | ---- |
 | Abraham Lincoln | Tactical | Charismatic | ??? | ??? |
 
 
