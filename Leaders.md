@@ -1,7 +1,5 @@
 # Introduction
 
-<div contenteditable>Hello, america.</div>
-
 ## Leaders
 
 | Leader  | Trait 1 | Trait 2 | Locked Trait | Unique Building |
